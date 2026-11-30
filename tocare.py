@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-tocare: YubiKey tray controller.
+Tocaré: YubiKey tray controller app.
 
 Right-click the tray icon to:
   - turn Yubico OTP on for a short window, then back off automatically

@@ -1,4 +1,4 @@
-# tocare
+# Tocaré
 
 A small Windows tray app that keeps your YubiKey quiet until you need it.
 
@@ -12,7 +12,11 @@ Right-click the tray icon to:
 - Park the key (OTP off) so accidental touches do nothing
 - Switch individual USB features on or off: OTP, FIDO2, U2F, PIV, OATH, OpenPGP, YubiHSM Auth
 
-The icon shows the state at a glance: green = OTP off, amber = OTP on, gray = no key found.
+The icon shows the state at a glance: 
+
+green = OTP off
+amber = OTP on
+gray = no key found.
 
 FIDO2 passkeys and security-key logins in your browser keep working with OTP off.
 
@@ -39,12 +43,12 @@ The exe is unsigned, so Windows SmartScreen or antivirus software may warn about
 tocare changes settings on your security key. Use it at your own risk.
 
 - Don't turn off FIDO2 unless you have a backup key or another way into your accounts.
-- tocare refuses changes that would leave the key impossible to reconfigure, unless you run it as administrator.
+- Tocaré refuses changes that would leave the key impossible to reconfigure, unless you run it as administrator.
 - Logs are written to `%LOCALAPPDATA%\tocare\tocare.log`.
 
 ## Disclaimer
 
-tocare is an independent project. It is not affiliated with, endorsed by, or sponsored by Yubico. YubiKey is a trademark of Yubico AB. It is used here only to describe the hardware this tool works with.
+Tocaré is an independent project. It is not affiliated with, endorsed by, or sponsored by Yubico. YubiKey is a trademark of Yubico AB. It is used here only to describe the hardware this tool works with.
 
 ## License
 
