@@ -1,8 +1,8 @@
-# tocare
+# Tocaré
 
 A small Windows tray app that keeps your YubiKey quiet until you need it.
 
-Laptop users often trigger the YubiKey's OTP feature by accident, which types a long string of characters into whatever window has focus. tocare lets you switch that off, and other USB features, with a right-click on the tray icon.
+Laptop users often trigger the YubiKey's OTP feature by accident, which types a long string of characters into whatever window has focus. Tocaré lets you switch that off, and other USB features, with a right-click on the tray icon.
 
 ## What it does
 
@@ -36,7 +36,7 @@ The exe is unsigned, so Windows SmartScreen or antivirus software may warn about
 
 ## Linux (experimental)
 
-tocare's code is mostly cross-platform, but Linux needs some system setup that pip can't do. This has not been tested on a real Linux machine yet, so please report what you find.
+Tocaré's code is mostly cross-platform, but Linux needs some system setup that pip can't do. This has not been tested on a real Linux machine yet, so please report what you find.
 
 **Debian / Ubuntu packages:**
 
@@ -49,7 +49,7 @@ sudo apt install python3-venv python3-gi gir1.2-ayatanaappindicator3-0.1 \
 - `libu2f-udev` installs the udev rules that let a normal user reach the key. Unplug and replug the key afterwards.
 - `python3-gi` and the AppIndicator package provide the tray icon.
 - `libpcsclite-dev` and `swig` are needed so pip can build `pyscard`.
-- `zenity` (or `kdialog` on KDE) shows the confirmation before FIDO2 is turned off. Without a dialog tool, tocare refuses that change.
+- `zenity` (or `kdialog` on KDE) shows the confirmation before FIDO2 is turned off. Without a dialog tool, Tocaré refuses that change.
 
 **GNOME** no longer shows tray icons by default. Install the "AppIndicator and KStatusNotifierItem Support" extension, or the icon won't appear. KDE and XFCE work out of the box.
 
@@ -68,15 +68,15 @@ The `--system-site-packages` flag lets the virtual environment see the system Py
 
 ## Safety
 
-tocare changes settings on your security key. Use it at your own risk.
+Tocaré changes settings on your security key. Use it at your own risk.
 
 - Don't turn off FIDO2 unless you have a backup key or another way into your accounts.
-- tocare refuses changes that would leave the key impossible to reconfigure, unless you run it as administrator.
+- Tocaré refuses changes that would leave the key impossible to reconfigure, unless you run it as administrator.
 - Logs are written to `%LOCALAPPDATA%\tocare\tocare.log` on Windows and `~/.local/state/tocare/tocare.log` on Linux.
 
 ## Disclaimer
 
-tocare is an independent project. It is not affiliated with, endorsed by, or sponsored by Yubico. YubiKey is a trademark of Yubico AB. It is used here only to describe the hardware this tool works with.
+Tocaré is an independent project. It is not affiliated with, endorsed by, or sponsored by Yubico. YubiKey is a trademark of Yubico AB. It is used here only to describe the hardware this tool works with.
 
 ## Credits
 
